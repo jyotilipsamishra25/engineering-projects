@@ -1,8 +1,8 @@
 # Engineering Projects Portfolio
 
-A collection of electronics, embedded-systems, cloud and networking projects built during my B.Tech in **Electronics & Telecommunication Engineering** at Pillai College of Engineering (University of Mumbai), plus a Smart India Hackathon 2025 submission.
+A collection of electronics, embedded-systems, cloud and networking projects built during my B.Tech in **Electronics & Telecommunication Engineering** at Pillai College of Engineering (University of Mumbai), plus a Smart India Hackathon 2025 submission and my major project on dielectric resonator antennas.
 
-Each project folder contains its own README, diagrams/images, and the full original report in `docs/`.
+Each project folder contains its own README, diagrams/images, and the original report or presentation.
 
 ## Projects
 
@@ -14,15 +14,17 @@ Each project folder contains its own README, diagrams/images, and the full origi
 | 4 | [Smart Lost & Found on AWS](04-smart-lost-and-found-aws) | Cloud computing | S3, EC2, IAM, Lambda, CloudWatch | 2026 |
 | 5 | [Secure Telecom Company Network](05-secure-telecom-network-packet-tracer) | Networking | Cisco Packet Tracer, VLAN, OSPF, ASA firewall, VoIP | Report |
 | 6 | [SIH 2025: Structural Stability Assessment Tool](06-sih2025-structural-stability-tool) | Disaster management / Hardware | ESP32, MPU-6050, PoE, Python | SIH 2025 |
+| 7 | [Dielectric Resonator Antenna (Major Project)](07-dielectric-resonator-antenna) | RF / Antenna design | Ansys HFSS, CST, Alumina and Zirconia CDRAs, VNA | 2025-27 |
 
 ## Skills demonstrated
 
+- **RF and antenna design:** dielectric resonator antennas, HFSS simulation, VNA measurement
 - **Embedded systems:** Arduino, 8051 microcontroller, ESP32, Raspberry Pi
 - **Hardware design:** sensor interfacing, breadboard prototyping, circuit schematics, PCB layout
 - **Software:** Embedded C, Arduino C++, Python
 - **Cloud:** AWS storage, serverless, access control and monitoring
 - **Networking:** VLANs, inter-VLAN routing, OSPF, DHCP, NAT, firewalls, wireless controllers, VoIP
-- **Tools:** Keil µVision, Proteus, PCB Wizard, Arduino IDE, Cisco Packet Tracer
+- **Tools:** Ansys HFSS, CST, Keil µVision, Proteus, PCB Wizard, Arduino IDE, Cisco Packet Tracer
 
 ## Repository structure
 
@@ -33,9 +35,18 @@ Each project folder contains its own README, diagrams/images, and the full origi
 ├── 03-pibeats-raspberry-pi-mixer/
 ├── 04-smart-lost-and-found-aws/
 ├── 05-secure-telecom-network-packet-tracer/
-└── 06-sih2025-structural-stability-tool/
+├── 06-sih2025-structural-stability-tool/
+└── 07-dielectric-resonator-antenna/
     ├── README.md   project overview
-    ├── images/     diagrams and screenshots
-    └── docs/       original report / presentation
+    ├── docs/       reports, presentation, notes
+    ├── hfss/       antenna models
+    └── results/    simulation and measurement plots
 ```
 
+## About
+
+I'm **Jyotilipsa Mishra**, an Electronics & Telecommunication Engineering student at Pillai College of Engineering, University of Mumbai. This repository collects my academic and hackathon projects across embedded systems, cloud and networking.
+
+- GitHub: [@jyotilipsamishra25](https://github.com/jyotilipsamishra25)
+- LinkedIn: add your link here
+- Email: add your email here

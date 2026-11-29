@@ -1,0 +1,8 @@
+parameter,metal_patch,alumina_cdra,zirconia_cdra
+radiation_mechanism,conduction,displacement,displacement
+relative_permittivity,4.40 (substrate),9.8,~23
+resonant_frequency_GHz,5.826,5.77,5.77
+S11_at_resonance_dB,-15.95,-25.07,-50.25
+VSWR,~1.4,~1.1,~1.006
+peak_realized_gain_dBi,3.80,5.40,7.75
+radiation_efficiency_percent,60,72,88
