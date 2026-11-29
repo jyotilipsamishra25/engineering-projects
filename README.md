@@ -39,6 +39,3 @@ Each project folder contains its own README, diagrams/images, and the full origi
     └── docs/       original report / presentation
 ```
 
-## About
-
-Replace this section with a line or two about yourself, plus links to your LinkedIn and email.
